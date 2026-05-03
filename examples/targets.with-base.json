@@ -1,0 +1,16 @@
+{
+  "baseUrl": "https://example.com",
+  "targets": [
+    {
+      "name": "home",
+      "url": "/",
+      "requiresAuth": false
+    },
+    {
+      "name": "absolute-elsewhere",
+      "url": "https://other.example/path",
+      "requiresAuth": false
+    }
+  ],
+  "ignoreLocators": []
+}

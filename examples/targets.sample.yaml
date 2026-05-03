@@ -1,0 +1,19 @@
+BASE_URL: https://app.example.com
+targets:
+  - name: dashboard
+    url: /dashboard
+    requiresAuth: false
+  - name: absolute-elsewhere
+    url: https://other.example/path
+    requiresAuth: false
+
+ignoreLocators:
+  - kind: substring
+    pattern: analytics
+    reason: Skip analytics widgets
+  - kind: regex
+    pattern: engagement|tracking
+    reason: Engagement noise
+  - kind: glob
+    pattern: "*cookie*"
+    reason: Third-party chat

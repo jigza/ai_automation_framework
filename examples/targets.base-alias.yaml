@@ -1,0 +1,5 @@
+BASE_URL: https://app.example.com
+targets:
+  - name: dashboard
+    url: /dashboard
+    requiresAuth: false

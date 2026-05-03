@@ -1,0 +1,9 @@
+[[targets]]
+name = "demo-home"
+url = "https://example.com"
+requiresAuth = false
+
+[[ignoreLocators]]
+kind = "glob"
+pattern = "*cookie*"
+reason = "Cookie banners"
